@@ -1,8 +1,8 @@
 
 
-# ArgumentNotFoundException #
 
 ## public class ArgumentNotFoundException ##
+
 
 Based of the .NET [KeyNotFoundException](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.keynotfoundexception?view=net-7.0) exception.
 
