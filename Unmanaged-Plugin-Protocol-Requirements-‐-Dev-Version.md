@@ -22,7 +22,7 @@ Points to Consider:
 * Your Match and WasNotMatched will be receiving Unicode strings instead of .NET FileSystemInfo items.
 * PluginInit is called with the version of the protocol the software would be using. Your plugin should return true if it supports it. Dev protocol is set to 0 currently once released, the protocol number may be changed. Once released, the protocol is considered frozen as is.
 *  SetCustomArg is not implemented yet on the managed side for unmanaged plugins but you *should* export it still so your plugin can receive custom arg info values when that feature is added.
-*  Your Unmanaged Plugin is functionally placed in the .NET echo system with a wrapper class.
+*  Your Unmanaged Plugin is functionally placed in the .NET ecosystem system with a wrapper class.
 
 
 
