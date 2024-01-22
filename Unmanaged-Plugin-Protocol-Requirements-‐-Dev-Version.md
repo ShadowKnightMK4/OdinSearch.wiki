@@ -24,6 +24,9 @@ Points to Consider:
 *  SetCustomArg is not implemented yet on the managed side for unmanaged plugins but you *should* export it still so your plugin can receive custom arg info values when that feature is added.
 *  Your Unmanaged Plugin is functionally placed in the .NET ecosystem system with a wrapper class.
 
+The two additional Routines PluginInit(DWORD Version) and SetCustomArg() work like this.
+
+On loading your Plugin, the app will call PluginInit() and pass the int representing the version of the protocol it uses. If your plugin supports it, return true otherwise return false.  The SetCustomArg currently is not called as of version 0.  It is there to eventually define a way to support assigning custom argument values to external plugins. It's still expected to be exported.
 
 
 
